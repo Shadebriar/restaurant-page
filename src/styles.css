@@ -1,0 +1,148 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #FFCCFF; 
+  color: #3a002d;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #FF33CC;
+  box-shadow: 0 4px 16px rgba(255, 51, 204, 0.25);
+}
+
+nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav button {
+  appearance: none;
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid transparent;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font: 700 0.95rem/1 'Plus Jakarta Sans', sans-serif;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+nav button:hover {
+  border-color: #ffffff;
+}
+
+nav button.active,
+nav button[aria-current="page"] {
+  background-color: #ffffff;
+  color: #FF33CC;
+}
+
+nav button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+#content {
+  max-width: 860px;
+  margin: 40px auto 72px;
+  padding: 0 20px;
+}
+
+h1,
+h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #FF33CC;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.75rem;
+  border-bottom: 2px solid #FF33CC;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+/* Home */
+.home-image {
+  width: min(230px, 55vw);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 24px;
+  padding: 18px;
+  background-color: #ffffff;
+  border: 2px solid #FF33CC;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px rgba(255, 51, 204, 0.16);
+}
+
+.home-description {
+  max-width: 56ch;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.15rem;
+  padding: 18px 22px;
+  background-color: #ffffff;
+  border: 2px solid #FF33CC;
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(255, 51, 204, 0.16);
+}
+
+/* Menu */
+#content > h2 + ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+#content > h2 + ul li {
+  background-color: #ffffff;
+  border: 2px solid #FF33CC;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-weight: 600;
+  box-shadow: 0 10px 26px rgba(255, 51, 204, 0.16);
+}
+
+/* Contact & About cards */
+#content > p:not(.home-description) {
+  background-color: #ffffff;
+  border: 2px solid #FF33CC;
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin: 0 0 12px;
+  box-shadow: 0 10px 26px rgba(255, 51, 204, 0.16);
+}
+
+#content > p strong {
+  color: #FF33CC;
+}
